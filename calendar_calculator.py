@@ -93,7 +93,7 @@ def main():
             continue
             
         if user_input.lower() in ['q', 'exit', 'quit']:
-            print("再见了宝宝！")
+            print("再见了！")
             break
             
         try:
